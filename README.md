@@ -52,7 +52,7 @@ This application allows users to encrypt and decrypt files directly in the brows
 ## 📁 Project Structure
 
 ```plaintext
-encryptanddecryptfiles/
+secure-file-encryptor/
 │
 ├── src/
 ├── pkg/
@@ -71,13 +71,13 @@ encryptanddecryptfiles/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/fakhersayeb/encryptanddecryptfiles.git
+git clone https://github.com/fakhersayeb/secure-file-encryptor.git
 ```
 
 ### Open the project
 
 ```bash
-cd encryptanddecryptfiles
+cd secure-file-encryptor
 ```
 
 ### Install wasm-pack
